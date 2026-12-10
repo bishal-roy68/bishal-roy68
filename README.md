@@ -5,7 +5,7 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · bishal-roy68</sub></p>
 <h1>Bishal Roy</h1>
-<h2>Frontend or full-stack engineer</h2>
+<h2>IT Consultant II & Aspiring Controls Engineer</h2>
 <p>IT Consultant II @ UM-Dearborn ITS | iOS Software Developer @ Apple Developer Academy | Computer &amp; Information Science @ University of Michigan-Dearborn</p>
 <p><strong>● Building and sharing work in public</strong></p>
 
@@ -22,7 +22,7 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Java · TypeScript · CSS</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>IT & Controls Engineering · Industrial Automation · Software Development</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>6 repositories · 6 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>19 contributions · 1 active days</p></td>
 </tr>
